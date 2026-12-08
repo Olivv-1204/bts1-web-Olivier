@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Série 2</title>
+</head>
+<body>
+<a href="index.html">Menu</a>
+
+<form action="emploi-du-temps.html" method="get">
+    <label for="nom">Nom :</label>
+    <input type="text" id="nom" name="nom" required>
+
+    <label for="email">Email :</label>
+    <input type="text" id="email" name="email" required>
+
+    <label for="date">Date de naissance :</label>
+    <input type="text" id="date" name="date">
+
+    <label for="activite">Activité :</label>
+    <select id="activite" name="activite">
+        <option value="Jobless">Chômage</option>
+        <option value="Cancer">Cancéreux</option>
+        <option value="Homeless">Sans Domicile Fixe</option>
+        <option value="Tetraplegique">Tétraplégique</option>
+        <option value="Depression">Dépressif</option>
+        <option value="Diabetes">Diabétique</option>
+        <option value="DownSyndrom">Trisomique</option>
+    </select>
+
+    <label for="textarea">Message :</label>
+    <input type="text" id="textarea" name="textarea">
+
+    <label for="checkbox">J'accepte le règlement :</label>
+    <input type="checkbox" id="checkbox" name="checkbox">
+
+    <button type="submit">Envoyer</button>
+</form>
+</body>
+</html>
